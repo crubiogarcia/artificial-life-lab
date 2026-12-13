@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local backups
+*.bak
+*.backup-*
+*.pre*
+*.embedbackup
+*.tmp
+
+# Simulation data
+data/*
+!data/.gitkeep
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Backups
+*.bak
+*.backup-*
+*.pre*
+*.embedbackup
+*.tmp
+
+# Local simulation data
+data/*
+!data/.gitkeep
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local settings
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+compose.override.yaml

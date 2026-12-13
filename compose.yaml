@@ -1,0 +1,28 @@
+services:
+  artificial-life-lab:
+    build: .
+    container_name: artificial-life-lab
+    working_dir: /app
+
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+
+    volumes:
+      - .:/app:ro
+      - ./data:/app/data:rw
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    mem_limit: 512m
+    cpus: 1.0
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
+
+    restart: unless-stopped
+    stop_grace_period: 30s
+
+    command: python main.py aquarium_01

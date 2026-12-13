@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Artificial Life Lab — History</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Artificial Life Lab</h1>
+
+        <nav class="lab-navigation">
+            <a href="/">Live simulation</a>
+            <a href="/history" class="active">History</a>
+        </nav>
+    	<span id="server-status">Connecting...</span>
+    </header>
+
+    <div id="history-page">
+
+        <div class="history-toolbar">
+
+            <select id="history-world"></select>
+
+            <select id="history-range">
+                <option value="12">Last hour</option>
+                <option value="72">Last 6 hours</option>
+                <option value="288" selected>Last 24 hours</option>
+            </select>
+
+            <span id="history-status"></span>
+
+        </div>
+
+        <div id="history-charts"></div>
+
+    </div>
+
+    <script src="/history.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Artificial Life Lab</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+<script id="aquarium-embed-mode">
+if (new URLSearchParams(location.search).get("embed") === "1") {
+    document.documentElement.classList.add("embed-mode");
+}
+</script>
+
+
+<style>
+html.embed-mode,
+html.embed-mode body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: transparent !important;
+    overflow: hidden;
+}
+
+html.embed-mode header,
+html.embed-mode aside {
+    display: none !important;
+}
+
+html.embed-mode main {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+html.embed-mode #viewport {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: transparent !important;
+    overflow: hidden;
+}
+
+html.embed-mode #world-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+</style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Artificial Life Lab</h1>
+
+        <nav class="lab-navigation">
+            <a href="/" class="active">Live simulation</a>
+            <a href="/history">History</a>
+        </nav>
+        <span id="server-status">Disconnected</span>
+    </header>
+
+    <main>
+
+        <aside id="sidebar">
+
+            <section>
+                <h2>Active Simulations</h2>
+
+                <select id="simulation-select">
+                    <option value="">
+                        No simulations available
+                    </option>
+                </select>
+            </section>
+
+            <section>
+                <h2>World Statistics</h2>
+
+                <p>Simulation: <span id="simulation-name">—</span></p>
+                <p>Status: <span id="simulation-status">—</span></p>
+                <p>Tick: <span id="tick">—</span></p>
+                <p>Entities: <span id="entity-count">—</span></p>
+            </section>
+
+            <div id="world-statistics"></div>
+
+        </aside>
+
+        <section id="viewport">
+
+            <canvas id="world-canvas"></canvas>
+
+            <div id="viewport-message">
+                No world loaded
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/renderer.js"></script>
+    <script src="/statistics.js"></script>
+    <script src="/app.js"></script>
+
+</body>
+
+</html>
