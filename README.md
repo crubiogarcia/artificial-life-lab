@@ -1,9 +1,8 @@
 # Artificial Life Lab
 
-<img width="1918" height="1028" alt="imagen" src="https://github.com/user-attachments/assets/2b650c00-55a8-493d-b9c4-7605d209e0fa" />
-
-
 A computational laboratory for designing, simulating and observing artificial worlds.
+
+<img width="1918" height="1028" alt="imagen" src="https://github.com/user-attachments/assets/2b650c00-55a8-493d-b9c4-7605d209e0fa" />
 
 ## 1. Architecture
 
