@@ -87,7 +87,7 @@ To select which worlds run automatically, specify their names after `python main
 
 Local web interface:
 
-http://192.168.1.150:8000/
+http://localhost:8000/
 
 The viewer allows observation and selection of active simulations without modifying their evolution.
 
