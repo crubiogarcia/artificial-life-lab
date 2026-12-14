@@ -30,21 +30,21 @@ A modular Python simulation engine running continuously on a Raspberry Pi within
 
 Each world is defined through three Python files:
 
-- config.py: spatial dimensions and simulation frequency.
-- setup.py: initial entities, environmental properties and conditions, through initialize(world).
-- rules.py: collection of rules governing the evolution of the world, exposed as RULES.
+- config.py: spatial dimensions and simulation frequency
+- setup.py: initial entities, environmental properties and conditions, through initialize(world)
+- rules.py: collection of rules governing the evolution of the world, exposed as RULES
 
 The engine is independent of the creative definition of each world.
 
 ## 4. Simulation lifecycle
 
-1. Load the world definition.
-2. Initialise or restore its state.
-3. Register the simulation.
-4. Execute rules at each tick.
-5. Update the world state.
-6. Save periodic checkpoints.
-7. Expose the state through the read-only API.
+1. Load the world definition
+2. Initialise or restore its state
+3. Register the simulation
+4. Execute rules at each tick
+5. Update the world state
+6. Save periodic checkpoints
+7. Expose the state through the read-only API
 
 Multiple simulations can evolve independently within the same engine.
 
@@ -78,12 +78,12 @@ To select which worlds run automatically, specify their names after `python main
 
 ## 6. Persistence
 
-- JSON checkpoints stored in data/.
-- Automatic saving every 10 mins.
-- Final save during graceful shutdown.
-- Restoration of saved states during startup.
-- World and entity properties must be JSON-compatible.
-- Exact stochastic reproducibility is not currently supported.
+- JSON checkpoints stored in data/
+- Automatic saving every 10 mins
+- Final save during graceful shutdown
+- Restoration of saved states during startup
+- World and entity properties must be JSON-compatible
+- Exact stochastic reproducibility is not currently supported
 
 ## 7. Visualisation
 
@@ -105,23 +105,23 @@ The viewer allows observation and selection of active simulations without modify
 
 ## 9. Security
 
-- Local network access.
-- Read-only source code.
-- Writable data directory.
-- Non-root container user.
-- No additional Linux capabilities.
-- Read-only HTTP API.
-- No privilege escalation.
+- Local network access
+- Read-only source code
+- Writable data directory
+- Non-root container user
+- No additional Linux capabilities
+- Read-only HTTP API
+- No privilege escalation
 
 Authentication and HTTPS are not implemented. Do not expose the service directly to the internet.
 
 ## 10. Design principles
 
-- Separation between engine and world definitions.
-- Independent world states.
-- Extensible rules and entities.
-- Continuous simulation.
-- Persistent evolution.
-- Separation between simulation and observation.
-- Computational efficiency.
-- Creative freedom.
+- Separation between engine and world definitions
+- Independent world states
+- Extensible rules and entities
+- Continuous simulation
+- Persistent evolution
+- Separation between simulation and observation
+- Computational efficiency
+- Creative freedom
