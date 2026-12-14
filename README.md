@@ -1,12 +1,12 @@
 # Artificial Life Lab
 
-A computational laboratory for designing, simulating and observing artificial worlds.
+A computational laboratory for designing, simulating and observing artificial worlds
 
 <img width="1918" height="1028" alt="imagen" src="https://github.com/user-attachments/assets/2b650c00-55a8-493d-b9c4-7605d209e0fa" />
 
 ## 1. Architecture
 
-A modular Python simulation engine running continuously on a Raspberry Pi within a Docker container, with an independent, read-only web visualisation interface.
+A modular Python simulation engine running continuously on a Raspberry Pi within a Docker container, with an independent, read-only web visualisation interface
 
 ## 2. Project structure
 
@@ -34,7 +34,7 @@ Each world is defined through three Python files:
 - setup.py: initial entities, environmental properties and conditions, through initialize(world)
 - rules.py: collection of rules governing the evolution of the world, exposed as RULES
 
-The engine is independent of the creative definition of each world.
+The engine is independent of the creative definition of each world
 
 ## 4. Simulation lifecycle
 
@@ -46,7 +46,7 @@ The engine is independent of the creative definition of each world.
 6. Save periodic checkpoints
 7. Expose the state through the read-only API
 
-Multiple simulations can evolve independently within the same engine.
+Multiple simulations can evolve independently within the same engine
 
 ## 5. Commands
 
@@ -74,7 +74,7 @@ Monitor computational resources:
 
 `docker stats artificial-life-lab`
 
-To select which worlds run automatically, specify their names after `python main.py` in compose.yaml and recreate the container.
+To select which worlds run automatically, specify their names after `python main.py` in compose.yaml and recreate the container
 
 ## 6. Visualisation
 
@@ -82,7 +82,7 @@ Local web interface:
 
 http://localhost:8000/
 
-The viewer allows observation and selection of active simulations without modifying their evolution.
+The viewer allows observation and selection of active simulations without modifying their evolution
 
 ## 7. Hardware and environment
 
@@ -94,7 +94,7 @@ The viewer allows observation and selection of active simulations without modify
 - Memory allocation: 512 MiB
 - CPU allocation: 1 CPU
 
-Authentication and HTTPS are not implemented. Do not expose the service directly to the internet.
+Authentication and HTTPS are not implemented. Do not expose the service directly to the internet
 
 ## 8. Design principles
 
