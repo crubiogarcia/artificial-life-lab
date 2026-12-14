@@ -76,16 +76,7 @@ Monitor computational resources:
 
 To select which worlds run automatically, specify their names after `python main.py` in compose.yaml and recreate the container.
 
-## 6. Persistence
-
-- JSON checkpoints stored in data/
-- Automatic saving every 10 mins
-- Final save during graceful shutdown
-- Restoration of saved states during startup
-- World and entity properties must be JSON-compatible
-- Exact stochastic reproducibility is not currently supported
-
-## 7. Visualisation
+## 6. Visualisation
 
 Local web interface:
 
@@ -93,7 +84,7 @@ http://localhost:8000/
 
 The viewer allows observation and selection of active simulations without modifying their evolution.
 
-## 8. Hardware and environment
+## 7. Hardware and environment
 
 - Raspberry Pi 4
 - 4 GB RAM
@@ -103,19 +94,9 @@ The viewer allows observation and selection of active simulations without modify
 - Memory allocation: 512 MiB
 - CPU allocation: 1 CPU
 
-## 9. Security
-
-- Local network access
-- Read-only source code
-- Writable data directory
-- Non-root container user
-- No additional Linux capabilities
-- Read-only HTTP API
-- No privilege escalation
-
 Authentication and HTTPS are not implemented. Do not expose the service directly to the internet.
 
-## 10. Design principles
+## 8. Design principles
 
 - Separation between engine and world definitions
 - Independent world states
